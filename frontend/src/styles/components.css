@@ -1,0 +1,1187 @@
+/* =====================================
+   FRAUDGUARD SIDEBAR
+===================================== */
+
+.sidebar-shell {
+    background: linear-gradient( 180deg, var(--color-sidebar) 0%, var(--color-sidebar-dark) 65%, var(--color-sidebar-bottom) 100%);
+}
+
+.sidebar-nav-link {
+    text-decoration: none;
+}
+
+.sidebar-nav-active {
+    background-color: var(--color-primary);
+    color: var(--color-text-white);
+    box-shadow: 0 8px 18px var(--color-sidebar-shadow);
+}
+
+.sidebar-nav-inactive {
+    color: var(--color-sidebar-text);
+}
+
+.sidebar-nav-inactive:hover {
+    background-color: var(--color-sidebar-hover);
+    color: var(--color-text-white);
+}
+
+.sidebar-divider {
+    border-color: var(--color-sidebar-border);
+}
+
+
+/* =====================================
+   FRAUDGUARD TOPBAR
+===================================== */
+
+.topbar {
+    height: 82px;
+    background-color: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.topbar-search {
+    background-color: var(--color-surface-secondary);
+    border: 1px solid var(--color-border);
+    color: var(--color-text-primary);
+    font-size: 13px;
+}
+
+.topbar-search::placeholder {
+    color: var(--color-text-secondary);
+}
+
+.topbar-search:focus {
+    border-color: var(--color-primary);
+    outline: none;
+    box-shadow: 0 0 0 3px rgb(109 40 217 / 10%);
+}
+
+.topbar-icon {
+    color: var(--color-text-secondary);
+}
+
+.topbar-avatar {
+    background-color: var(--color-primary);
+    color: var(--color-text-white);
+}
+
+.topbar-user {
+    color: var(--color-text-primary);
+}
+
+.topbar-notification {
+    background-color: var(--color-red);
+    color: var(--color-text-white);
+}
+
+
+/* =====================================
+   FRAUDGUARD DASHBOARD KPI CARDS
+===================================== */
+
+
+/* =====================================
+   KPI CARD EDGE AND SURFACE POLISH
+===================================== */
+
+.stat-card {
+    min-width: 0;
+    padding: 25px;
+    border: 1px solid rgb(148 163 184 / 22%);
+    border-radius: 18px;
+    box-shadow: 0 2px 5px rgb(15 23 42 / 3%), 0 8px 20px rgb(15 23 42 / 5%);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 5px 12px rgb(15 23 42 / 6%), 0 14px 28px rgb(15 23 42 / 9%);
+    border-color: rgb(100 116 139 / 35%);
+}
+
+
+/* KPI CARD BACKGROUNDS */
+
+.stat-card-blue {
+    background-color: var(--color-card-blue);
+}
+
+.stat-card-teal {
+    background-color: var(--color-card-teal);
+}
+
+.stat-card-purple {
+    background-color: var(--color-card-purple);
+}
+
+.stat-card-amber {
+    background-color: var(--color-card-amber);
+}
+
+
+/* KPI ICON CONTAINERS */
+
+.stat-card-icon {
+    display: flex;
+    width: 48px;
+    height: 48px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    flex-shrink: 0;
+}
+
+
+/* KPI ICON COLOURS */
+
+.stat-icon-blue {
+    background-color: rgb(37 99 235 / 12%);
+    color: var(--color-blue);
+}
+
+.stat-icon-teal {
+    background-color: rgb(13 148 136 / 12%);
+    color: var(--color-teal);
+}
+
+.stat-icon-purple {
+    background-color: rgb(124 58 237 / 12%);
+    color: var(--color-purple);
+}
+
+.stat-icon-amber {
+    background-color: rgb(245 158 11 / 14%);
+    color: var(--color-amber);
+}
+
+
+/* KPI VALUE TYPOGRAPHY */
+
+.stat-card-value {
+    font-size: clamp(1.35rem, 2vw, 1.75rem);
+    line-height: 1.25;
+    letter-spacing: -0.025em;
+    overflow-wrap: anywhere;
+}
+
+
+/* KPI RESPONSIVE GRID */
+
+.stat-card-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+@media (max-width: 1200px) {
+    .stat-card-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .stat-card-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .stat-card {
+        padding: 20px;
+    }
+}
+
+
+/* =====================================
+   DASHBOARD PANELS
+===================================== */
+
+.dashboard-panel {
+    min-width: 0;
+    padding: 25px;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 18px;
+    box-shadow: 0 2px 5px rgb(15 23 42 / 3%), 0 8px 20px rgb(15 23 42 / 5%);
+}
+
+.dashboard-panel-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--color-text-primary);
+}
+
+.dashboard-panel-description {
+    margin-top: 6px;
+    font-size: 12px;
+    line-height: 1.6;
+    color: var(--color-text-secondary);
+}
+
+
+/* =====================================
+   TRANSACTION CLASSIFICATION PANEL
+===================================== */
+
+.classification-content {
+    margin-top: 22px;
+    padding: 20px;
+    background-color: var(--color-background);
+    border: 1px solid var(--color-border);
+    border-radius: 16px;
+}
+
+.classification-chart-tile {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 14px;
+    padding: 14px;
+    box-shadow: 0 3px 10px rgb(15 23 42 / 4%);
+}
+
+.classification-total {
+    background-color: var(--color-card-purple);
+    border-radius: 9px;
+    padding: 6px 9px;
+    text-align: center;
+}
+
+.classification-total-value {
+    color: var(--color-sidebar);
+    font-size: 21px;
+    font-weight: 800;
+    line-height: 1.2;
+}
+
+.classification-total-label {
+    color: var(--color-text-secondary);
+    font-size: 9px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.classification-item {
+    border-radius: 12px;
+    padding: 12px;
+    border: 1px solid transparent;
+}
+
+.classification-item-blue {
+    background-color: var(--color-card-blue);
+}
+
+.classification-item-teal {
+    background-color: var(--color-card-teal);
+}
+
+.classification-item-purple {
+    background-color: var(--color-card-purple);
+}
+
+.classification-item-grey {
+    background-color: #E2E8F0;
+}
+
+.classification-item-value {
+    font-size: 21px;
+    font-weight: 800;
+    color: var(--color-text-primary);
+}
+
+
+/* RECENT FRAUD ALERTS */
+
+.fraud-alert-heading-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    color: var(--color-sidebar);
+    background-color: var(--color-card-purple);
+}
+
+.fraud-alert-empty {
+    display: flex;
+    min-height: 170px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 22px;
+    padding: 24px;
+    border: 1px solid var(--color-border);
+    border-radius: 14px;
+    background-color: var(--color-surface-secondary);
+    color: var(--color-text-secondary);
+    text-align: center;
+}
+
+.fraud-alert-empty p {
+    margin: 0;
+    color: var(--color-text-primary);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.fraud-alert-empty span {
+    font-size: 12px;
+}
+
+.fraud-alert-table-header {
+    border-bottom: 1px solid var(--color-border);
+    color: var(--color-text-secondary);
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.fraud-alert-table-header th {
+    padding: 14px 12px;
+    white-space: nowrap;
+}
+
+.fraud-alert-table-row {
+    border-bottom: 1px solid var(--color-border);
+    color: var(--color-text-primary);
+    font-size: 12px;
+}
+
+.fraud-alert-table-row td {
+    padding: 16px 12px;
+    white-space: nowrap;
+}
+
+.fraud-alert-table-row:last-child {
+    border-bottom: none;
+}
+
+.fraud-alert-risk-high,
+.fraud-alert-risk-moderate,
+.fraud-alert-risk-low {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.fraud-alert-risk-high {
+    background-color: #FEE2E2;
+    color: #B91C1C;
+}
+
+.fraud-alert-risk-moderate {
+    background-color: var(--color-card-amber);
+    color: #92400E;
+}
+
+.fraud-alert-risk-low {
+    background-color: var(--color-card-blue);
+    color: #1D4ED8;
+}
+
+
+/* FRAUD MONITORING KPI CARDS */
+
+.fraud-monitoring-stat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 26px;
+}
+
+.fraud-monitoring-stat-card {
+    min-width: 0;
+    padding: 23px;
+    border: 1px solid var(--color-border);
+    border-radius: 16px;
+    box-shadow: 0 3px 10px rgb(15 23 42 / 4%);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fraud-monitoring-stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 18px rgb(15 23 42 / 8%);
+}
+
+.fraud-stat-blue {
+    background-color: var(--color-card-blue);
+}
+
+.fraud-stat-purple {
+    background-color: var(--color-card-purple);
+}
+
+.fraud-stat-teal {
+    background-color: var(--color-card-teal);
+}
+
+.fraud-stat-amber {
+    background-color: var(--color-card-amber);
+}
+
+.fraud-monitoring-stat-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    flex-shrink: 0;
+    border-radius: 12px;
+}
+
+.fraud-stat-icon-blue {
+    color: #2563EB;
+    background-color: rgb(37 99 235 / 12%);
+}
+
+.fraud-stat-icon-purple {
+    color: #7C3AED;
+    background-color: rgb(124 58 237 / 12%);
+}
+
+.fraud-stat-icon-teal {
+    color: #0D9488;
+    background-color: rgb(13 148 136 / 12%);
+}
+
+.fraud-stat-icon-amber {
+    color: #B45309;
+    background-color: rgb(180 83 9 / 12%);
+}
+
+@media (max-width: 1100px) {
+    .fraud-monitoring-stat-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .fraud-monitoring-stat-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* FRAUD ALERT FILTERS */
+
+.fraud-filter-heading-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    color: var(--color-sidebar);
+    background-color: var(--color-card-purple);
+}
+
+.fraud-filter-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.fraud-filter-field {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.fraud-filter-field label {
+    color: var(--color-text-primary);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.fraud-filter-field input,
+.fraud-filter-field select {
+    width: 100%;
+    height: 43px;
+    padding: 0 12px;
+    border: 1px solid var(--color-border);
+    border-radius: 9px;
+    outline: none;
+    background-color: var(--color-surface-secondary);
+    color: var(--color-text-primary);
+    font-size: 12px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fraud-filter-field input:focus,
+.fraud-filter-field select:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgb(109 40 217 / 10%);
+}
+
+.fraud-filter-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.fraud-filter-apply,
+.fraud-filter-reset {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 40px;
+    padding: 0 17px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.fraud-filter-apply {
+    border: 1px solid var(--color-primary);
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.fraud-filter-apply:hover {
+    background-color: var(--color-sidebar);
+}
+
+.fraud-filter-reset {
+    border: 1px solid var(--color-border);
+    background-color: var(--color-surface);
+    color: var(--color-text-secondary);
+}
+
+.fraud-filter-reset:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+}
+
+@media (max-width: 1100px) {
+    .fraud-filter-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .fraud-filter-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* FRAUDULENT TRANSACTIONS TABLE */
+
+.fraud-table-container {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+}
+
+.fraud-transactions-table {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.fraud-transactions-table thead {
+    background-color: var(--color-surface-secondary);
+}
+
+.fraud-transactions-table th {
+    padding: 15px 14px;
+    color: var(--color-text-secondary);
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.fraud-transactions-table td {
+    padding: 16px 14px;
+    color: var(--color-text-primary);
+    font-size: 12px;
+    white-space: nowrap;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.fraud-transactions-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.fraud-transactions-table tbody tr:hover {
+    background-color: var(--color-surface-secondary);
+}
+
+
+/* RISK LEVEL BADGES */
+
+.fraud-risk-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 76px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.fraud-risk-high {
+    color: #7C3AED;
+    background-color: #E9D5FF;
+}
+
+.fraud-risk-moderate {
+    color: #0F766E;
+    background-color: #99F6E4;
+}
+
+.fraud-risk-low {
+    color: #1D4ED8;
+    background-color: #DBEAFE;
+}
+
+
+/* VIEW TRANSACTION BUTTON */
+
+.fraud-table-view-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    padding: 7px 11px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background-color: var(--color-surface);
+    color: var(--color-primary);
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.fraud-table-view-button:hover {
+    border-color: var(--color-primary);
+    background-color: var(--color-card-purple);
+}
+
+
+/* EMPTY TABLE STATE */
+
+.fraud-table-empty {
+    display: flex;
+    min-height: 220px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 30px;
+    color: var(--color-text-muted);
+    text-align: center;
+}
+
+.fraud-table-empty h3 {
+    margin: 0;
+    color: var(--color-text-primary);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.fraud-table-empty p {
+    max-width: 420px;
+    margin: 0;
+    color: var(--color-text-secondary);
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+
+/* TRANSACTION DETAILS INVESTIGATION MODAL */
+
+.transaction-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background-color: rgb(22 11 64 / 55%);
+    backdrop-filter: blur(3px);
+}
+
+.transaction-details-modal {
+    width: 100%;
+    max-width: 850px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border: 1px solid var(--color-border);
+    border-radius: 16px;
+    background-color: var(--color-surface);
+    box-shadow: 0 24px 70px rgb(22 11 64 / 25%);
+}
+
+.transaction-modal-header {
+    position: sticky;
+    top: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 22px 26px;
+    border-bottom: 1px solid var(--color-border);
+    background-color: var(--color-surface);
+}
+
+.transaction-modal-header h2 {
+    margin: 0;
+    color: var(--color-text-primary);
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.transaction-modal-header p {
+    margin: 5px 0 0;
+    color: var(--color-text-secondary);
+    font-size: 12px;
+}
+
+.transaction-modal-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    flex-shrink: 0;
+    border: 1px solid var(--color-border);
+    border-radius: 9px;
+    background-color: var(--color-surface-secondary);
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.transaction-modal-close:hover {
+    border-color: var(--color-primary);
+    background-color: var(--color-card-purple);
+    color: var(--color-primary);
+}
+
+.transaction-modal-content {
+    padding: 24px 26px;
+}
+
+.transaction-detail-section {
+    margin-bottom: 24px;
+    padding: 20px;
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    background-color: var(--color-surface);
+}
+
+.transaction-detail-section h3 {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 0 0 20px;
+    color: var(--color-sidebar);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.transaction-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 24px;
+}
+
+.transaction-detail-grid>div {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.transaction-detail-grid span {
+    color: var(--color-text-secondary);
+    font-size: 11px;
+    font-weight: 500;
+}
+
+.transaction-detail-grid strong {
+    overflow-wrap: anywhere;
+    color: var(--color-text-primary);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.fraud-risk-text-high {
+    color: var(--color-purple) !important;
+}
+
+.fraud-risk-text-moderate {
+    color: var(--color-teal) !important;
+}
+
+.fraud-risk-text-low {
+    color: var(--color-blue) !important;
+}
+
+.transaction-modal-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding-top: 18px;
+    border-top: 1px solid var(--color-border);
+}
+
+.transaction-modal-footer span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--color-text-secondary);
+    font-size: 11px;
+}
+
+.transaction-modal-footer button {
+    min-height: 38px;
+    padding: 0 20px;
+    border: 1px solid var(--color-primary);
+    border-radius: 8px;
+    background-color: var(--color-primary);
+    color: var(--color-text-white);
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.transaction-modal-footer button:hover {
+    background-color: var(--color-sidebar);
+}
+
+@media (max-width: 600px) {
+    .transaction-modal-overlay {
+        padding: 10px;
+    }
+    .transaction-modal-header,
+    .transaction-modal-content {
+        padding: 18px;
+    }
+    .transaction-detail-section {
+        padding: 15px;
+    }
+    .transaction-detail-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    .transaction-modal-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+
+/* FRAUD MONITORING PAGINATION */
+
+.fraud-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 18px 20px;
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    background-color: var(--color-surface);
+    box-shadow: 0 2px 8px rgb(22 11 64 / 4%);
+}
+
+.fraud-pagination-info {
+    color: var(--color-text-secondary);
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.fraud-pagination-controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.fraud-pagination-controls label {
+    color: var(--color-text-secondary);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.fraud-pagination-controls select {
+    height: 36px;
+    min-width: 65px;
+    padding: 0 10px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    outline: none;
+    background-color: var(--color-surface-secondary);
+    color: var(--color-text-primary);
+    font-size: 12px;
+}
+
+.fraud-pagination-controls select:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgb(109 40 217 / 10%);
+}
+
+.fraud-pagination-page {
+    margin: 0 5px;
+    color: var(--color-text-primary);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.fraud-pagination-controls button {
+    min-height: 36px;
+    padding: 0 13px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background-color: var(--color-surface);
+    color: var(--color-primary);
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.fraud-pagination-controls button:hover:not(:disabled) {
+    border-color: var(--color-primary);
+    background-color: var(--color-card-purple);
+}
+
+.fraud-pagination-controls button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+@media (max-width: 700px) {
+    .fraud-pagination {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .fraud-pagination-controls {
+        width: 100%;
+        gap: 8px;
+    }
+}
+
+
+/* TRANSACTION EXPLORER TABLE */
+
+.transaction-table-container {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+}
+
+.transaction-history-table {
+    width: 100%;
+    min-width: 1150px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.transaction-history-table th {
+    padding: 14px 16px;
+    background: var(--color-surface-secondary);
+    color: var(--color-text-secondary);
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+}
+
+.transaction-history-table td {
+    padding: 15px 16px;
+    border-top: 1px solid var(--color-border);
+    color: var(--color-text-primary);
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.transaction-history-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.transaction-history-table tbody tr:hover {
+    background: var(--color-surface-secondary);
+}
+
+.transaction-status-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.transaction-status-fraud {
+    background: #FEE2E2;
+    color: #B91C1C;
+}
+
+.transaction-status-legitimate {
+    background: #DBEAFE;
+    color: #1D4ED8;
+}
+
+.transaction-status-unclassified {
+    background: #E2E8F0;
+    color: #475569;
+}
+
+.transaction-view-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 7px 11px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background: white;
+    color: var(--color-primary);
+    font-size: 12px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.transaction-view-button:hover {
+    background: var(--color-primary);
+    color: white;
+    border-color: var(--color-primary);
+}
+
+.transaction-table-empty {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.transaction-table-empty h3 {
+    color: var(--color-text-primary);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.transaction-table-empty p {
+    margin-top: 7px;
+    color: var(--color-text-secondary);
+    font-size: 13px;
+}
+
+
+/* =========================================
+   FRAUDGUARD REPORT PDF PRINT STYLES
+========================================= */
+
+@media print {
+    /* Hide application navigation and controls */
+    .sidebar-shell,
+    .topbar,
+    .print\:hidden {
+        display: none !important;
+    }
+    /* Reset application layout */
+    html,
+    body,
+    #root {
+        min-height: 0 !important;
+        height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #FFFFFF !important;
+        overflow: visible !important;
+    }
+    body {
+        color: #1E293B !important;
+        font-size: 10pt !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+    /* Expand the report content */
+    main {
+        display: block !important;
+        width: 100% !important;
+        min-height: 0 !important;
+        height: auto !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow: visible !important;
+        background: #FFFFFF !important;
+    }
+    /* Hide all reports by default */
+    .report-section {
+        display: none !important;
+    }
+    /* Display only the selected report */
+    .report-section.print-selected {
+        display: block !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #FFFFFF !important;
+        break-inside: auto !important;
+    }
+    /* Allow the main report panel to span multiple pages */
+    .report-section.print-selected .dashboard-panel {
+        display: block !important;
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 16px !important;
+        box-shadow: none !important;
+        border-color: #CBD5E1 !important;
+        background: #FFFFFF !important;
+        break-inside: auto !important;
+        overflow: visible !important;
+    }
+    /* Keep individual KPI cards together */
+    .report-section.print-selected .grid>div {
+        break-inside: avoid !important;
+    }
+    /* Prevent table containers from clipping content */
+    .report-section.print-selected .overflow-x-auto {
+        overflow: visible !important;
+    }
+    /* Keep table rows together while allowing tables to span pages */
+    .report-section.print-selected table {
+        width: 100% !important;
+        border-collapse: collapse !important;
+        font-size: 8pt !important;
+        break-inside: auto !important;
+    }
+    .report-section.print-selected tr {
+        break-inside: avoid !important;
+    }
+    .report-section.print-selected th,
+    .report-section.print-selected td {
+        padding: 6px !important;
+        border: 1px solid #CBD5E1 !important;
+        color: #1E293B !important;
+        overflow-wrap: anywhere;
+    }
+    /* Clean printed page */
+    @page {
+        size: A4 portrait;
+        margin: 12mm;
+    }
+}

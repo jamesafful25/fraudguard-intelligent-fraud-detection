@@ -1,0 +1,55 @@
+:root {
+    /* =====================================
+       BRAND COLOURS
+    ===================================== */
+    --color-sidebar: #3B0764;
+    --color-sidebar-dark: #1E1045;
+    --color-sidebar-bottom: #160B40;
+    --color-primary: #6D28D9;
+    /* =====================================
+       GHANA-INSPIRED ACCENT COLOURS
+    ===================================== */
+    --color-accent-red: #EF4444;
+    --color-accent-gold: #FACC15;
+    --color-accent-green: #10B981;
+    /* =====================================
+       APPLICATION BACKGROUNDS
+    ===================================== */
+    --color-background: #F0F4FA;
+    --color-surface: #FFFFFF;
+    --color-surface-secondary: #F8FAFC;
+    /* =====================================
+   KPI CARD BACKGROUND COLOURS
+===================================== */
+    --color-card-blue: #DBEAFE;
+    --color-card-teal: #99F6E4;
+    --color-card-purple: #E9D5FF;
+    --color-card-amber: #FDE68A;
+    /* =====================================
+       TEXT COLOURS
+    ===================================== */
+    --color-text-white: #FFFFFF;
+    --color-text-primary: #1E293B;
+    --color-text-secondary: #64748B;
+    --color-text-muted: #94A3B8;
+    --color-sidebar-text: #EDE9FE;
+    --color-sidebar-muted: #DDD6FE;
+    --color-sidebar-icon: #C4B5FD;
+    /* =====================================
+       STATUS AND ANALYTICS COLOURS
+    ===================================== */
+    --color-status-online: #34D399;
+    --color-blue: #2563EB;
+    --color-green: #10B981;
+    --color-red: #EF4444;
+    --color-amber: #F59E0B;
+    --color-purple: #7C3AED;
+    --color-teal: #0D9488;
+    /* =====================================
+       BORDERS AND EFFECTS
+    ===================================== */
+    --color-border: #E2E8F0;
+    --color-sidebar-border: rgb(196 181 253 / 20%);
+    --color-sidebar-hover: rgb(109 40 217 / 35%);
+    --color-sidebar-shadow: rgb(22 11 64 / 30%);
+}
